@@ -28,7 +28,6 @@ I built a Python framework to run concurrent headless voice sessions on a single
 
 ### Client Work
 
-- **Earth Engineering Associates** — Website for a geotechnical/geological engineering consulting firm. [[Live Demo](https://earth-engineering-website.pages.dev)]
 - **Designer Portfolio** — Portfolio site built for a visual and brand designer client. [[Live Demo](https://saad-portfolio.21108124ml.workers.dev)]
 
 ### NDA
