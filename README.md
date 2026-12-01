@@ -1,14 +1,12 @@
 # Syed Abdul Hadi Sabih
 
-Real-time voice AI engineer — WebRTC, sub-second turn latency, self-hosted STT/TTS pipelines, RAG. Also build full-stack AI applications and automation tools end to end.
+I built [Voxely](https://voxely.space/), a voice AI receptionist that answers business calls around the clock, books appointments, and takes messages. I specialize in real-time audio over WebRTC and self-hosted speech recognition and synthesis.
 
 ### Flagship Projects
 
-**Voxely** [[Live SaaS Product](https://voxely.space/)]
-- **Problem**: High-latency, unnatural conversational voice agents degrade customer experience.
-- **Stack**: WebRTC, FastAPI, React/TS, custom STT/TTS pipelines.
-- **Hard part**: Orchestrating multi-model pipelines over WebRTC while maintaining strict sub-second turn latency.
-- **Result**: Live production SaaS answering inbound business calls 24/7, booking appointments, and taking messages.
+**Voxely**
+
+When a caller finishes speaking, the receptionist has to start its reply quickly enough to keep the conversation flowing. I built a WebRTC pipeline that coordinates speech recognition, response generation, and speech synthesis with a sub-second turn latency target. The application uses FastAPI and React with TypeScript.
 
 **Voice Cloning Engine** [[Code](https://github.com/sabhierfan/voice-cloning-engine)]
 - **Problem**: Third-party voice synthesis APIs are expensive and introduce network latency to real-time pipelines.
@@ -17,10 +15,16 @@ Real-time voice AI engineer — WebRTC, sub-second turn latency, self-hosted STT
 - **Result**: Self-hosted, high-fidelity voice cloning engine trained on just 2 hours of clean audio data.
 
 **Concurrent Voice Session Infrastructure**
-- **Problem**: Testing and running real-time voice pipelines at scale requires many simultaneous audio sessions, but browser-based audio assumes one physical microphone per machine.
-- **Stack**: Python, Docker, Linux ALSA/PulseAudio virtual devices, dual-LLM pipeline.
-- **Hard part**: Building OS-level virtual microphone routing so each headless container streams independent real-time audio, with per-session device isolation and no contention across containers.
-- **Result**: Containerized framework orchestrating concurrent headless audio sessions on a single host, with sub-second transcription and intent handling.
+
+I built a Python framework to run concurrent headless voice sessions on a single Linux host. Each Docker container reads from its own virtual microphone through ALSA/PulseAudio. That isolation lets each session transcribe its own audio and handle intent independently.
+
+```mermaid
+flowchart TB
+    subgraph host["Single Linux host"]
+        micA["Virtual microphone A"] --> sessionA["Headless session A · Docker container"]
+        micB["Virtual microphone B"] --> sessionB["Headless session B · Docker container"]
+    end
+```
 
 ### Other Projects
 
