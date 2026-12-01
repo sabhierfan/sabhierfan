@@ -29,7 +29,6 @@ Real-time voice AI engineer — WebRTC, sub-second turn latency, self-hosted STT
 - **Skin Analyze** — Cross-platform React Native app for skin analysis with camera capture and on-device ML inference. [[Code](https://github.com/sabhierfan/Skin_Analyze)]
 - **ChronosAI** — Schedule and timetable management web app with Firebase-backed auth. [[Live Demo](https://chronosai-frontend.pages.dev)]
 - **Little Story Teller** — AI-powered storytelling app generating stories via NLP. [[Code](https://github.com/sabhierfan/Little-Story-Teller)]
-- **Cat vs Dog Classification** — CNN image classifier with data augmentation and evaluation metrics. [[Code](https://github.com/sabhierfan/cat-and-dog-classification)]
 
 ### Client Work
 
