@@ -18,14 +18,6 @@ When a caller finishes speaking, the receptionist has to start its reply quickly
 
 I built a Python framework to run concurrent headless voice sessions on a single Linux host. Each Docker container reads from its own virtual microphone through ALSA/PulseAudio. That isolation lets each session transcribe its own audio and handle intent independently.
 
-```mermaid
-flowchart TB
-    subgraph host["Single Linux host"]
-        micA["Virtual microphone A"] --> sessionA["Headless session A · Docker container"]
-        micB["Virtual microphone B"] --> sessionB["Headless session B · Docker container"]
-    end
-```
-
 ### Other Projects
 
 - **Medinova** — Healthcare scheduling platform prototype with patient/doctor/admin dashboards and an AI symptom-triage assistant. [[Code](https://github.com/sabhierfan/medinova)] [[Live Demo](https://medinova.21108124ml.workers.dev)]
